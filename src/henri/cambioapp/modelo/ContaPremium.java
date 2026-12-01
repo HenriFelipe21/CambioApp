@@ -22,7 +22,7 @@ public class ContaPremium extends ContaInternacional {
 
     @Override
     public boolean permiteCrypto() {
-        return true; // Permite transferir fundos para/de contas Crypto
+        return true; //permite transferir fundos para/de contas Crypto
     }
 
     public void aplicarRendimento(double percentual) {

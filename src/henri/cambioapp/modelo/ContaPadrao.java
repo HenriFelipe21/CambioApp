@@ -3,7 +3,7 @@ package henri.cambioapp.modelo;
 import java.util.Set;
 
 public class ContaPadrao extends ContaInternacional {
-    private static final double PERCENTUAL_TAXA = 0.025; // 2,5% de tarifa administrativa
+    private static final double PERCENTUAL_TAXA = 0.015; //1,5% de tarifa administrativa
     private static final Set<String> MOEDAS_FIAT = Set.of("BRL", "USD", "EUR");
 
     public ContaPadrao(String numeroConta, String titular, String moeda, double saldoInicial) {
@@ -22,7 +22,7 @@ public class ContaPadrao extends ContaInternacional {
 
     @Override
     public boolean permiteCrypto() {
-        return false; // Bloqueia operações envolvendo criptoativos
+        return false; //bloqueia operações envolvendo criptoativos
     }
 
     @Override
