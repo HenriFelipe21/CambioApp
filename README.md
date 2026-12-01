@@ -57,11 +57,11 @@ java -cp out henri.cambioapp.Main
 
 ### Decorator (ConversorFallback)
 
-* Caso a AwesomeAPI falhe por ausência de internet ou erro inesperado, o sistema alterna automaticamente para a cotação offline sem exigir alteração no `GerenciadorCarteiras`. Ao tentar converter com a API e capturar `CambioException` para acionar automaticamente o offline, o sistema continua funcionando.
+* Caso a AwesomeAPI falhe por ausência de internet ou erro inesperado, o sistema alterna automaticamente para a cotação offline sem exigir alteração no GerenciadorCarteiras. Ao tentar converter com a API e capturar `CambioException` para acionar automaticamente o offline, o sistema continua funcionando.
 
 ## Testes Unitários
 
- 1. testSingletonGerenciador - Garantia de instância única no Singleton em `GerenciadorCarteiras`.
+ 1. testSingletonGerenciador - Garantia de instância única no Singleton em GerenciadorCarteiras.
 
  2. testCadastroBuscaEDuplicidade - Cadastro, busca, duplicidade de conta e conta inexistente.
 
