@@ -139,7 +139,7 @@ public class CambioAppTest {
         gerenciador.limparContas();
 
         ContaPadrao origem = new ContaPadrao("1001", "Henri", "BRL", 2000.0);
-        ContaPadrao destino = new ContaPadrao("1002", "Maria", "USD", 100.0);
+        ContaPadrao destino = new ContaPadrao("1002", "Jose", "USD", 100.0);
         gerenciador.cadastrarConta(origem);
         gerenciador.cadastrarConta(destino);
 
@@ -243,7 +243,7 @@ public class CambioAppTest {
         gerenciador.limparContas();
 
         gerenciador.cadastrarConta(new ContaPadrao("1001", "Henri", "BRL", 1000.0));
-        gerenciador.cadastrarConta(new ContaPadrao("1002", "Maria", "USD", 500.0));
+        gerenciador.cadastrarConta(new ContaPadrao("1002", "Jose", "USD", 500.0));
         ConversorMoeda offline = new ConversorOffline();
 
         boolean erroMesmaConta = false;
