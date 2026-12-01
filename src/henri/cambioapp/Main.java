@@ -40,10 +40,10 @@ public class Main {
 
     private static void inicializarDadosDemonstracao() {
         try {
-            gerenciador.cadastrarConta(new ContaPadrao("1001", "Henri Costa", "BRL", 5000.00));
-            gerenciador.cadastrarConta(new ContaPadrao("1002", "Maria Silva", "USD", 1000.00));
-            gerenciador.cadastrarConta(new ContaPremium("2001", "Henri Costa", "BRL", 25000.00));
-            gerenciador.cadastrarConta(new ContaCrypto("3001", "Henri Costa", "BTC", 0.05000000, "Bitcoin Mainnet"));
+            gerenciador.cadastrarConta(new ContaPadrao("1001", "Henri Felipe", "BRL", 5000.00));
+            gerenciador.cadastrarConta(new ContaPadrao("1002", "Conta Secundaria", "USD", 1000.00));
+            gerenciador.cadastrarConta(new ContaPremium("2001", "Henri Felipe", "BRL", 25000.00));
+            gerenciador.cadastrarConta(new ContaCrypto("3001", "Henri Felipe", "BTC", 0.05000000, "Bitcoin Mainnet"));
         } catch (CambioException e) {
             System.out.println("Erro ao carregar contas iniciais: " + e.getMessage());
         }
